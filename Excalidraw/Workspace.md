@@ -1570,6 +1570,28 @@ Under Infra Activities:
 
 Show preview before creating ^2SFjx6sg
 
+Work
+---
+
+- Grafana Dashboard setup:
+    - PF2
+        - Analysis & Finalization - 4 SP - Jyothish - 3 Dec
+        - Setup & Verification - 6 SP - Rushitha - 7 Dec
+    - PF3
+        - Analysis & Finalization - 4 SP - Rushitha - 2 Dec
+        - Setup & Verification - 6 SP - Jyothish - 4 Dec
+- MCP BRD Analysis & Work
+- Redis Cleanup
+    - Dynamic field in GCP Layers
+    - DNS Based redis
+    - VM Cleanup (services VM)
+- Unit Testing
+    - Check impact & finalize next steps
+- Audit Scans integration into CI/CD
+    - Tech analysis & review for new Infra resources - 4 SP - Rushitha - 3 Dec
+    - Implementation & Verification - 4 SP - Jyothish - 8 Dec
+ ^NpRvsXJo
+
 ## Embedded Files
 d76546810cdb45414f6fdc66e2c3efeeac3b10e8: [[Pasted Image 20260709114827_344.png]]
 
@@ -2616,12 +2638,22 @@ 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
 
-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
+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
 
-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
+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
 
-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
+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
 
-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
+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
 ```
 %%
